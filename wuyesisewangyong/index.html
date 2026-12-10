@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>午夜四色网_午夜四色网官方入口_四色影像社区</title>
+<meta name="description" content="午夜四色网是面向影像创作者的四色美学社区，提供午夜蓝、绛紫、鎏金、墨青四种主题色视觉灵感、作品解析与社区活动，官方网站入口与创作指南。">
+<meta name="keywords" content="午夜四色网,四色影像社区,午夜蓝视觉,四色美学,影像创作">
+<meta name="author" content="午夜四色网">
+<meta property="og:title" content="午夜四色网 - 四色影像美学社区">
+<meta property="og:description" content="午夜四色网以午夜蓝、绛紫、鎏金、墨青构建四色影像美学体系，汇聚创作者作品、色彩解析与线下活动。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --deep:#0e1230;
+  --midnight:#1b2a5e;
+  --violet:#6d3fa0;
+  --gold:#d8a544;
+  --ink:#1f6f6b;
+  --paper:#f2f3fa;
+  --card:#ffffff;
+  --text:#1b1f33;
+  --muted:#5b6480;
+  --line:#dfe3f0;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(14,18,48,.12);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--midnight);text-decoration:none}
+a:hover,a:focus-visible{color:var(--violet)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--maxw));margin:0 auto}
+.section{padding:clamp(2.4rem,5vw,4.6rem) 0}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--violet);font-weight:700;text-transform:uppercase;margin-bottom:.6rem}
+.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--muted);max-width:62ch}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;padding:.72em 1.5em;border-radius:999px;
+  background:var(--midnight);color:#fff;font-weight:600;border:0;cursor:pointer;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover,.btn:focus-visible{background:var(--violet);color:#fff;transform:translateY(-2px);box-shadow:0 8px 20px rgba(109,63,160,.35)}
+.btn.ghost{background:transparent;color:var(--midnight);border:1.5px solid var(--midnight)}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--midnight);color:#fff}
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(242,243,250,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;color:var(--deep);letter-spacing:.03em}
+.logo .dots{display:inline-flex;gap:3px}
+.logo .dots i{width:9px;height:9px;border-radius:50%;display:block}
+.logo .dots i:nth-child(1){background:var(--midnight)}
+.logo .dots i:nth-child(2){background:var(--violet)}
+.logo .dots i:nth-child(3){background:var(--gold)}
+.logo .dots i:nth-child(4){background:var(--ink)}
+.nav-links{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-links a{font-weight:600;font-size:.94rem;color:var(--text);padding:.3em 0;border-bottom:2px solid transparent;transition:border-color .18s,color .18s}
+.nav-links a:hover,.nav-links a:focus-visible,.nav-links a[aria-current="true"]{color:var(--violet);border-bottom-color:var(--gold)}
+.nav-right{display:flex;align-items:center;gap:.7rem}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .35rem .28rem .9rem;gap:.4rem}
+.search-box input{border:0;outline:0;background:transparent;font-size:.88rem;width:9.5rem;color:var(--text)}
+.search-box button{border:0;background:var(--midnight);color:#fff;border-radius:999px;padding:.35em .85em;font-size:.82rem;cursor:pointer}
+.search-box button:hover{background:var(--violet)}
+.burger{display:none;background:transparent;border:1.5px solid var(--line);border-radius:10px;width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger span{width:20px;height:2px;background:var(--deep);border-radius:2px;transition:.2s}
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(216,165,68,.32),transparent 45%),
+    radial-gradient(circle at 85% 12%,rgba(109,63,160,.55),transparent 52%),
+    radial-gradient(circle at 70% 90%,rgba(31,111,107,.45),transparent 55%),
+    linear-gradient(140deg,var(--deep),var(--midnight) 70%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:clamp(2.6rem,6vw,5rem) 0}
+.hero h1{color:#fff;margin-bottom:.4em}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--gold),#f4d68d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#d9dcf0;font-size:1.03rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2rem;list-style:none;padding:0}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--gold)}
+.hero-stats span{font-size:.82rem;color:#c4c9e6}
+.hero-art{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.hero-art figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:0 16px 34px rgba(0,0,0,.4);position:relative}
+.hero-art figure:nth-child(2){transform:translateY(1.6rem)}
+.hero-art figure:nth-child(3){transform:translateY(-1rem)}
+.hero-art img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.hero-art figcaption{position:absolute;left:0;right:0;bottom:0;padding:.55rem .8rem;font-size:.76rem;background:linear-gradient(transparent,rgba(14,18,48,.85));color:#eef0fa}
+.band{background:linear-gradient(90deg,var(--ink),var(--midnight));color:#eaf6f4;padding:1rem 0}
+.band .wrap{display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center;justify-content:space-between;font-size:.9rem}
+.band strong{color:#fff}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(14,18,48,.06);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9cfe8}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.tag{position:absolute;top:.7rem;left:.7rem;background:rgba(14,18,48,.82);color:#fff;font-size:.72rem;padding:.28em .7em;border-radius:999px;letter-spacing:.05em}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4em}
+.card-body p{color:var(--muted);font-size:.92rem;flex:1}
+.card-meta{display:flex;gap:.9rem;font-size:.8rem;color:#8a91ab;flex-wrap:wrap;margin-top:.6em}
+.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;list-style:none;padding:0;margin:0}
+.swatch{border-radius:var(--radius);padding:1.2rem 1rem;color:#fff;min-height:170px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 8px 20px rgba(14,18,48,.14);transition:transform .2s}
+.swatch:hover{transform:translateY(-4px)}
+.swatch b{font-size:1.02rem;display:block}
+.swatch small{opacity:.88;font-size:.78rem;line-height:1.6}
+.swatch.c1{background:linear-gradient(160deg,#1b2a5e,#0e1230)}
+.swatch.c2{background:linear-gradient(160deg,#6d3fa0,#40235f)}
+.swatch.c3{background:linear-gradient(160deg,#d8a544,#a5761f)}
+.swatch.c4{background:linear-gradient(160deg,#1f6f6b,#144a47)}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.6rem 1.6rem}
+.timeline li::before{content:"";position:absolute;left:-8px;top:.55rem;width:14px;height:14px;border-radius:50%;background:var(--gold);border:3px solid var(--paper)}
+.timeline b{display:block;color:var(--midnight)}
+.timeline span{font-size:.85rem;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 1.8rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.45em 1.1em;
+  font-size:.86rem;font-weight:600;color:var(--muted);cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--violet);color:var(--violet)}
+.chip[aria-pressed="true"]{background:var(--midnight);border-color:var(--midnight);color:#fff}
+.empty-hint{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:12px;color:var(--muted);font-size:.92rem}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.mini-btn{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.34em .85em;
+  font-size:.82rem;cursor:pointer;color:var(--muted);display:inline-flex;align-items:center;gap:.35em;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--violet);color:var(--violet)}
+.mini-btn.on{background:var(--violet);border-color:var(--violet);color:#fff}
+.mini-btn.saved{background:var(--gold);border-color:var(--gold);color:#3a2a05}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;margin-bottom:.8rem;transition:border-color .18s}
+.faq details[open]{border-color:var(--violet)}
+.faq summary{cursor:pointer;font-weight:600;padding:1rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--violet);font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq p{color:var(--muted);font-size:.94rem;padding-bottom:.4rem}
+.newsletter{background:linear-gradient(135deg,var(--deep),var(--midnight) 60%,var(--violet));border-radius:22px;color:#fff;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center}
+.newsletter p{color:#d5d9ee;margin-bottom:0}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{flex:1;min-width:170px;border:0;border-radius:999px;padding:.8em 1.2em;font-size:.92rem;outline:0}
+.sub-form input:focus{box-shadow:0 0 0 3px rgba(216,165,68,.6)}
+.sub-form button{white-space:nowrap}
+.form-msg{font-size:.86rem;color:#ffe6a8;margin:.6rem 0 0;min-height:1.2em}
+footer.site{background:var(--deep);color:#c7cce4;padding:3rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;letter-spacing:.04em}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+footer.site li{margin-bottom:.5rem}
+footer.site a{color:#c7cce4}
+footer.site a:hover{color:var(--gold)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9aa1c0}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--deep);color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 26px rgba(0,0,0,.35);transition:.28s;z-index:200;border:1px solid rgba(255,255,255,.16);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:22px;width:48px;height:48px;border-radius:50%;
+  background:var(--midnight);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(14,18,48,.35);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--violet)}
+.modal{
+  position:fixed;inset:0;background:rgba(14,18,48,.62);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:300;
+}
+.modal.show{display:flex}
+.modal-box{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;max-height:86vh;overflow:auto;box-shadow:var(--shadow)}
+.modal-box h3{color:var(--midnight)}
+.modal-box textarea{width:100%;min-height:110px;border:1px solid var(--line);border-radius:12px;padding:.8rem;font-family:inherit;font-size:.92rem;resize:vertical}
+.modal-close{border:0;background:var(--paper);border-radius:999px;padding:.4em .9em;cursor:pointer;float:right;font-size:.84rem}
+.hide{display:none !important}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-art{max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .swatches{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .newsletter{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .burger{display:flex}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:flex-start;gap:0;padding:.6rem 4%;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 24px rgba(14,18,48,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{width:100%}
+  .nav-links a{display:block;padding:.8em 0;width:100%;border-bottom:1px solid var(--line)}
+  .search-box{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .swatches{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.22rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:460px){
+  .swatches{grid-template-columns:1fr}
+  .hero-art{grid-template-columns:1fr 1fr;gap:.6rem}
+  .hero-art figure:nth-child(2),.hero-art figure:nth-child(3){transform:none}
+  .foot-grid{grid-template-columns:1fr}
+  .search-mobile{display:flex}
+}
+.search-mobile{display:none;padding-bottom:.8rem}
+.search-mobile .search-box{display:flex;width:100%}
+.search-mobile .search-box input{flex:1;width:auto}
+@media (max-width:760px){.search-mobile{display:block}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top" aria-label="午夜四色网首页">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        午夜四色网
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于四色</a></li>
+        <li><a href="#palette">四色体系</a></li>
+        <li><a href="#works">作品精选</a></li>
+        <li><a href="#journal">四色日志</a></li>
+        <li><a href="#activity">社区活动</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+      <div class="nav-right">
+        <form class="search-box" role="search" id="searchForm">
+          <label class="hide" for="searchInput">站内搜索</label>
+          <input id="searchInput" type="search" placeholder="搜索四色作品或话题" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+        <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <div class="search-mobile">
+      <form class="search-box" role="search" id="searchFormMobile">
+        <label class="hide" for="searchInputMobile">站内搜索</label>
+        <input id="searchInputMobile" type="search" placeholder="搜索四色作品或话题" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Midnight Four Colors</span>
+        <h1>午夜四色网：用<em>四种颜色</em>记录城市入夜之后的影像</h1>
+        <p>午夜四色网是一个专注夜间影像与色彩表达的创作社区。我们把午夜蓝、绛紫、鎏金、墨青定为品牌的四色语言，围绕这四种颜色组织作品展示、色彩解析、拍摄手记与线下观片会，帮助每一位创作者在光线变暗的时刻，依然能找到稳定的表达方式。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#works">浏览四色作品</a>
+          <a class="btn ghost" href="#joined" style="color:#fff;border-color:rgba(255,255,255,.7)">加入社区</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>4</b><span>品牌主题色</span></li>
+          <li><b>126</b><span>已收录作品</span></li>
+          <li><b>38</b><span>期四色日志</span></li>
+          <li><b>12</b><span>座城市观片会</span></li>
+        </ul>
+      </div>
+      <div class="hero-art" aria-label="午夜四色网主题影像">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="午夜蓝天空下的雪山与星轨，午夜四色网主题影像一">
+          <figcaption>午夜蓝 · 星野</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="夜幕下城市霓虹呈现绛紫色调，午夜四色网主题影像二">
+          <figcaption>绛紫 · 街灯</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="黄昏鎏金色雾中森林光线，午夜四色网主题影像三">
+          <figcaption>鎏金 · 余晖</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=700&q=70" alt="墨青色水面与远山倒影，午夜四色网主题影像四">
+          <figcaption>墨青 · 静水</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <div class="wrap">
+      <span><strong>本期主题：</strong>低照度下的四色平衡</span>
+      <span>截稿：2026 年 12 月 28 日</span>
+      <a href="#joined" style="color:var(--gold);font-weight:700">投稿入口 →</a>
+    </div>
+  </div>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <span class="eyebrow">关于我们</span>
+      <h2>午夜四色网在做什么</h2>
+      <div class="split">
+        <div>
+          <p class="lead">午夜四色网从一个只做夜间主题的小型观片小组开始，逐步整理出一套以四色为核心的影像表达方法。</p>
+          <p>城市入夜之后，光线变少、色温变低，很多人会误以为夜晚只有黑色。午夜四色网希望修正这种印象：夜色里依然有层次分明的蓝、紫、金、青，四种颜色分别对应不同的拍摄场景与情绪。我们把这些颜色做成公开可查的色值体系，并围绕它们组织作品征集、拍摄手记和线下交流。</p>
+          <p>网站目前的栏目包括四色体系说明、作品精选、四色日志、社区活动与常见问答。所有内容围绕夜间影像展开，不做与色彩和影像无关的延伸。创作者可以在这里查看同色系作品、记录自己的拍摄参数、参与主题征集，也可以申请加入城市观片会，与同城创作者面对面交流。</p>
+          <ul class="timeline">
+            <li><b>2023 年春 · 观片小组起步</b><span>十二位夜拍爱好者在旧厂房里做了第一场四色主题观片。</span></li>
+            <li><b>2024 年 · 四色色值确定</b><span>经过反复校色，确定午夜蓝、绛紫、鎏金、墨青四组主色与辅助色。</span></li>
+            <li><b>2025 年 · 社区栏目开放</b><span>作品收录与四色日志正式上线，投稿通道对公众开放。</span></li>
+            <li><b>2026 年 · 城市观片会</b><span>十二座城市建立固定观片点，四色主题征集改为双月一期。</span></li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=70" alt="午夜四色网夜间观片会现场，观众在暗色空间中观看四色影像投影" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="palette" style="background:#fff">
+    <div class="wrap">
+      <span class="eyebrow">色彩体系</span>
+      <h2>午夜四色网的四种品牌色</h2>
+      <p class="lead">四色不是装饰，而是午夜四色网组织内容的基本坐标。每一种颜色都对应推荐场景、推荐色值与常见误区。</p>
+      <ul class="swatches">
+        <li class="swatch c1">
+          <b>午夜蓝</b>
+          <small>主色值 #1B2A5E<br>适合星野、安静街巷与长曝场景。推荐在日落后四十分钟内拍摄，保留天空残留的蓝色层次。常见误区是把饱和度推得太高，导致暗部细节丢失。</small>
+        </li>
+        <li class="swatch c2">
+          <b>绛紫</b>
+          <small>主色值 #6D3FA0<br>适合霓虹、橱窗与雨夜反射。紫调容易在后期偏移，建议先锁定白平衡再调色。常见误区是让紫色侵占整张画面，失去冷暖对比。</small>
+        </li>
+        <li class="swatch c3">
+          <b>鎏金</b>
+          <small>主色值 #D8A544<br>适合路灯、暖窗与黄昏余晖。金色是高光区域的主角，建议压缩高光保留灯具纹理。常见误区是让金色变成大面积的过曝白块。</small>
+        </li>
+        <li class="swatch c4">
+          <b>墨青</b>
+          <small>主色值 #1F6F6B<br>适合水面、雾气与冷调室内。墨青负责画面里的平衡与呼吸感。常见误区是过度去饱和，让青色显得脏而无力。</small>
+        </li>
+      </ul>
+      <p style="margin-top:1.6rem;color:var(--muted);font-size:.92rem">说明：以上色值为午夜四色网公开的品牌参考值，实际输出时需根据显示设备与色彩空间做适当补偿。</p>
+    </div>
+  </section>
+
+  <section class="section" id="works">
+    <div class="wrap">
+      <span class="eyebrow">作品精选</span>
+      <h2>四色主题作品与拍摄手记</h2>
+      <p class="lead">按颜色筛选，查看午夜四色网近期收录的作品与手记节选。</p>
+      <div class="filters" role="group" aria-label="按颜色筛选作品">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="blue" aria-pressed="false">午夜蓝</button>
+        <button class="chip" data-filter="violet" aria-pressed="false">绛紫</button>
+        <button class="chip" data-filter="gold" aria-pressed="false">鎏金</button>
+        <button class="chip" data-filter="ink" aria-pressed="false">墨青</button>
+      </div>
+      <div class="grid-3" id="workGrid">
+        <article class="card" data-color="blue">
+          <div class="thumb">
+            <span class="tag">午夜蓝</span>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="午夜蓝海边长曝光作品，作者林见山，收录于午夜四色网" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>沿海公路的第四十分钟</h3>
+            <p>日落后天空进入蓝调时刻，作者用 8 秒长曝把海面压成平滑的灰蓝。手记提到，此时把机内色温固定在 4200K，能减少后期反复调整。</p>
+            <div class="card-meta"><span>林见山</span><span>2026-10-08</span><span>长曝</span></div>
+            <div class="actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ 喜欢 <span>128</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-color="violet">
+          <div class="thumb">
+            <span class="tag">绛紫</span>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="绛紫色霓虹雨夜街道作品，作者周晚舟，收录于午夜四色网" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>雨夜霓虹的紫色边界</h3>
+            <p>作者把机位放低，让积水的反射填满画面下半部。紫调只留在灯牌与水面，其余区域保持冷灰，避免整张照片偏向单一色相。</p>
+            <div class="card-meta"><span>周晚舟</span><span>2026-10-22</span><span>街头</span></div>
+            <div class="actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ 喜欢 <span>96</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-color="gold">
+          <div class="thumb">
+            <span class="tag">鎏金</span>
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70" alt="鎏金色雾中路灯与树影作品，作者沈拾，收录于午夜四色网" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>雾夜里的一盏路灯</h3>
+            <p>雾把灯光散成柔和的金色光晕。作者建议在雾天适当欠曝半档，让灯罩纹理保留下来，而不是让金色变成一团过曝的亮斑。</p>
+            <div class="card-meta"><span>沈拾</span><span>2026-11-02</span><span>雾景</span></div>
+            <div class="actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ 喜欢 <span>214</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-color="ink">
+          <div class="thumb">
+            <span class="tag">墨青</span>
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=70" alt="墨青色高山湖泊与夜色倒影作品，作者许墨川，收录于午夜四色网" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>湖面把夜色收进青色</h3>
+            <p>无风的两个小时里，湖面把远山与天际线完整复刻。作者用偏振镜压低水面反光，让墨青呈现出接近墨块的通透质感。</p>
+            <div class="card-meta"><span>许墨川</span><span>2026-11-15</span><span>风光</span></div>
+            <div class="actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ 喜欢 <span>175</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-color="blue">
+          <div class="thumb">
+            <span class="tag">午夜蓝</span>
+            <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=800&q=70" alt="午夜蓝星空下的山脊剪影作品，作者宋野，收录于午夜四色网" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>山脊线上方的蓝色时刻</h3>
+            <p>作者在海拔两千米处等待云层散开，用赤道仪跟踪拍摄三分钟。画面里的蓝并非后期添加，而是高原夜空真实的色温表现。</p>
+            <div class="card-meta"><span>宋野</span><span>2026-11-21</span><span>星空</span></div>
+            <div class="actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ 喜欢 <span>302</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-color="violet">
+          <div class="thumb">
+            <span class="tag">绛紫</span>
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=70" alt="绛紫色舞台灯光下的观众剪影作品，作者叶知秋，收录于午夜四色网" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>演出散场前的紫色余温</h3>
+            <p>舞台灯切换的间隙只有几秒，作者抓拍观众抬头的一刻。画面以绛紫为主调，人物轮廓反而留成深色剪影，情绪更集中。</p>
+            <div class="card-meta"><span>叶知秋</span><span>2026-11-29</span><span>现场</span></div>
+            <div class="actions">
+              <button class="mini-btn like" type="button" aria-pressed="false">♡ 喜欢 <span>143</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">当前颜色筛选下暂无收录作品，试试切换到其他颜色。</p>
+    </div>
+  </section>
+
+  <section class="section" id="journal" style="background:#fff">
+    <div class="wrap">
+      <span class="eyebrow">四色日志</span>
+      <h2>午夜四色网的观察与解析</h2>
+      <p class="lead">编辑部与社区作者共同记录的低照度影像观察，每周更新。</p>
+      <div class="grid-2">
+        <article class="card">
+          <div class="thumb">
+            <span class="tag">解析</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜景中蓝色与金色对比的四色日志配图" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>为什么蓝色时刻只有那么短</h3>
+            <p>蓝调时刻的持续时间随纬度与季节变化，冬季往往比夏季更短。午夜四色网建议提前查好日落时间，在日落前三十分钟到达机位，把设备参数预置好。真正可用的拍摄窗口可能只有十几分钟，临时调整容易错过峰值。日志还整理了城市与高原两类环境的蓝调差异。</p>
+            <div class="card-meta"><span>编辑部</span><span>2026-11-30</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <span class="tag">评测</span>
+            <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=900&q=70" alt="夜间镜头与三脚架摆放的四色日志配图" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>夜间固定机位的三次调参记录</h3>
+            <p>同一机位、同一取景，作者分别用高感、长曝与堆栈三种方式处理夜景。结论是长曝负责质感，高感负责抓时机，堆栈适合补齐暗部。三种方式并不互斥，午夜四色网的做法是先定构图，再按画面里最亮与最暗的区域决定曝光策略，最后回看四色色值是否偏移。</p>
+            <div class="card-meta"><span>沈拾</span><span>2026-11-18</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="newsletter" id="joined" style="margin-top:2.2rem">
+        <div>
+          <h2 style="color:#fff">加入午夜四色网</h2>
+          <p>订阅四色日志、获取双月主题征集提醒与城市观片会通知。我们只发送与夜间影像有关的内容。</p>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+        <form class="sub-form" id="subForm">
+          <label class="hide" for="emailInput">邮箱</label>
+          <input id="emailInput" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn" type="submit" style="background:var(--gold);color:#2c1e00">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="activity">
+    <div class="wrap">
+      <span class="eyebrow">社区活动</span>
+      <h2>双月征集与城市观片会</h2>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=70" alt="城市夜色中四色主题观片会与观众交流的场景" loading="lazy">
+        <div>
+          <p class="lead">午夜四色网的活动只围绕夜间影像展开，规模不大，但节奏稳定。</p>
+          <p>双月征集每期给出一个与四色有关的命题，例如「低照度下的四色平衡」要求投稿作品同时出现两种以上品牌色，并提交不少于一百字的拍摄说明。评审由编辑部与社区作者共同组成，入选作品进入作品精选并附作者手记。</p>
+          <p>城市观片会采用小规模预约制，每场二十人左右。参与者可以带三到五张作品到场，现场使用统一校色设备回看，交流重点是色值控制与构图取舍，而不是器材比较。</p>
+          <ul class="timeline">
+            <li><b>2026 年 12 月 28 日</b><span>双月征集截稿：低照度下的四色平衡。</span></li>
+            <li><b>2027 年 1 月 10 日</b><span>征集结果公布，入选作品进入作品精选。</span></li>
+            <li><b>2027 年 1 月 24 日</b><span>四城同步观片会，线上同步开启观片直播。</span></li>
+          </ul>
+          <button class="btn" id="joinBtn" type="button">申请参加观片会</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="background:#fff">
+    <div class="wrap">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于午夜四色网的问答</h2>
+      <div class="faq">
+        <details>
+          <summary>午夜四色网是什么性质的网站？</summary>
+          <p>午夜四色网是一个以夜间影像和色彩表达为主题的创作社区，提供作品收录、色彩体系说明、日志解析与线下观片会信息。网站不涉及与影像色彩无关的其他内容。</p>
+        </details>
+        <details>
+          <summary>四种颜色是固定的吗？</summary>
+          <p>午夜蓝、绛紫、鎏金、墨青是长期使用的品牌主色，不会频繁更换。每期征集可能围绕其中一到两种颜色展开，但色值本身保持稳定，方便作者对照自己的作品。</p>
+        </details>
+        <details>
+          <summary>如何投稿？需要注意什么？</summary>
+          <p>投稿通过双月征集通道提交，需要包含作品文件、拍摄参数与一段拍摄说明。说明里请注明画面中出现的品牌色，以及你在现场是如何控制色温的。重复投稿同一张作品不会重复收录。</p>
+        </details>
+        <details>
+          <summary>城市观片会可以带朋友一起吗？</summary>
+          <p>可以，但需要提前在申请中注明随行人数。每场座位有限，我们会按报名顺序确认。观片会现场提供统一校色设备，建议自带原始文件而不是压缩后的社交平台图片。</p>
+        </details>
+        <details>
+          <summary>作品被收录后还能修改说明吗？</summary>
+          <p>可以。收录后的七天内可通过订阅邮箱回复修改请求，编辑部会在下个工作日更新。超过七天的修改会标注更新时间，避免读者对照时产生困惑。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff">
+          <span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          午夜四色网
+        </a>
+        <p style="font-size:.88rem;margin-top:.8rem;color:#9aa1c0">以午夜蓝、绛紫、鎏金、墨青四色记录夜间影像，为创作者提供稳定的表达坐标。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#about">关于四色</a></li>
+          <li><a href="#palette">四色体系</a></li>
+          <li><a href="#works">作品精选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区</h3>
+        <ul>
+          <li><a href="#journal">四色日志</a></li>
+          <li><a href="#activity">社区活动</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>投稿邮箱：editor@midnight-four.example</li>
+          <li>合作咨询：hello@midnight-four.example</li>
+          <li>观片会预约：每周一开放</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 午夜四色网 · 四色影像社区</span>
+      <span>内容围绕夜间影像与色彩表达 · 更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" id="modalClose">关闭</button>
+    <h3 id="joinTitle">申请参加城市观片会</h3>
+    <p style="font-size:.92rem;color:var(--muted)">请留下简单信息，我们会在开放预约时通知你。提交后信息仅用于本次预约。</p>
+    <form id="joinForm">
+      <p><label for="joinName" style="font-size:.88rem;font-weight:600">称呼</label><br>
+      <input id="joinName" type="text" required placeholder="如何称呼你" style="width:100%;padding:.7em .9em;border:1px solid var(--line);border-radius:10px;font-size:.92rem"></p>
+      <p><label for="joinCity" style="font-size:.88rem;font-weight:600">城市</label><br>
+      <select id="joinCity" style="width:100%;padding:.7em .9em;border:1px solid var(--line);border-radius:10px;font-size:.92rem">
+        <option>北京</option><option>上海</option><option>成都</option><option>广州</option><option>杭州</option><option>其他</option>
+      </select></p>
+      <p><label for="joinNote" style="font-size:.88rem;font-weight:600">备注</label><br>
+      <textarea id="joinNote" placeholder="想参加的主题或带上的人数"></textarea></p>
+      <button class="btn" type="submit">提交申请</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"午夜四色网",
+  "alternateName":"四色影像社区",
+  "url":"https://www.midnight-four.example/",
+  "description":"午夜四色网是专注夜间影像与色彩表达的创作社区，围绕午夜蓝、绛紫、鎏金、墨青四种品牌色组织作品收录、色彩解析与城市观片会。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"午夜四色网",
+    "foundingDate":"2023",
+    "email":"editor@midnight-four.example"
+  }
+}
+</script>
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 搜索前端过滤
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+  function applyFilter(){
+    var q = (currentQuery || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var colorOk = activeFilter === 'all' || card.getAttribute('data-color') === activeFilter;
+      var textOk = !q || card.textContent.toLowerCase().indexOf(q) !== -1 ||
+                   (card.querySelector('img') && (card.querySelector('img').alt || '').toLowerCase().indexOf(q) !== -1);
+      var show = colorOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+    if(q && visible){
+      var target = document.getElementById('works');
+      if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+  var currentQuery = '';
+  function bindSearch(formId, inputId){
+    var form = document.getElementById(formId);
+    var input = document.getElementById(inputId);
+    if(!form || !input) return;
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      currentQuery = input.value;
+      applyFilter();
+      if(currentQuery.trim()){
+        toast('已按“' + currentQuery.trim() + '”筛选作品');
+      } else {
+        toast('已清空搜索条件');
+      }
+    });
+    input.addEventListener('input', function(){
+      if(input.value === ''){
+        currentQuery = '';
+        applyFilter();
+      }
+    });
+  }
+  bindSearch('searchForm','searchInput');
+  bindSearch('searchFormMobile','searchInputMobile');
+
+  // 标签筛选
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var f = chip.getAttribute('data-filter');
+      if(activeFilter === f) return;
+      activeFilter = f;
+      chips.forEach(function(c){
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+
+  // 点赞与收藏
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var span = like.querySelector('span');
+      var num = parseInt(span.textContent, 10) || 0;
+      var on = like.classList.toggle('on');
+      like.setAttribute('aria-pressed', on ? 'true' : 'false');
+      span.textContent = on ? num + 1 : num - 1;
+      like.firstChild.nodeValue = on ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+      toast(on ? '已记录你的喜欢' : '已取消喜欢');
+      return;
+    }
+    var save = e.target.closest('.save');
+    if(save){
+      var saved = save.classList.toggle('saved');
+      save.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      save.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏夹' : '已移出收藏夹');
+    }
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    if(!email){
+      formMsg.textContent = '请先填写邮箱地址。';
+      return;
+    }
+    formMsg.textContent = '订阅成功，四色日志会发送到 ' + email + '。';
+    subForm.reset();
+    toast('订阅成功');
+  });
+
+  // 观片会申请弹窗
+  var modal = document.getElementById('joinModal');
+  var joinForm = document.getElementById('joinForm');
+  function openModal(){
+    modal.classList.add('show');
+    var first = document.getElementById('joinName');
+    if(first) setTimeout(function(){ first.focus(); }, 60);
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('joinBtn').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('joinName').value.trim();
+    var city = document.getElementById('joinCity').value;
+    if(!name){
+      toast('请填写称呼');
+      return;
+    }
+    closeModal();
+    joinForm.reset();
+    toast(name + '，已记录你的' + city + '观片会申请');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 滚动联动导航高亮
+  var sections = ['about','palette','works','journal','activity','faq'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  var links = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          links.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+  </html>
